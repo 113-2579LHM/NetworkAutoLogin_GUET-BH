@@ -1,0 +1,276 @@
+@charset "utf-8";
+/* 页面基础设置-start */
+html, body {
+	font-family: "微软雅黑";
+}
+
+#submitForm, #online {
+	cursor: pointer;
+}
+
+#displayImg {
+	display: none;
+}
+/* 页面基础设置-end */
+
+/* 轮播设置-start */
+div.slideBox {
+	position: relative;
+	width: 670px;
+	height: 200px;
+	overflow: hidden;
+}
+
+div.slideBox ul.items {
+	position: absolute;
+	float: left;
+	background: none;
+	list-style: none;
+	padding: 0px;
+	margin: 0px;
+}
+
+div.slideBox ul.items li {
+	float: left;
+	background: none;
+	list-style: none;
+	padding: 0px;
+	margin: 0px;
+	text-align: center;
+}
+
+div.slideBox ul.items li a {
+	/*float: left;*/
+	line-height: normal !important;
+	padding: 0px !important;
+	border: none;
+}
+
+div.slideBox ul.items li a img {
+	margin: 0px !important;
+	padding: 0px !important;
+	/*display: block;*/
+	border: none;
+}
+
+div.slideBox div.tips {
+	position: absolute;
+	bottom: 0px;
+	width: 100%;
+	height: 50px;
+	background-color: #000;
+	overflow: hidden;
+}
+
+div.slideBox div.tips div.title {
+	position: absolute;
+	left: 0px;
+	top: 0px;
+	height: 100%;
+}
+
+div.slideBox div.tips div.title a {
+	color: #FFF;
+	font-size: 18px;
+	line-height: 50px;
+	margin-left: 10px;
+	text-decoration: none;
+}
+
+div.slideBox div.tips div.title a:hover {
+	text-decoration: underline !important;
+}
+
+div.slideBox div.tips div.nums {
+	position: absolute;
+	right: 0px;
+	top: 0px;
+	height: 100%;
+}
+
+div.slideBox div.tips div.nums a {
+	display: inline-block;
+	float: left ;
+	width: 20px;
+	height: 20px;
+	background-color: #FFF;
+	text-indent: -99999px;
+	margin: 15px 10px 0px 0px;
+}
+
+div.slideBox div.tips div.nums a.active {
+	background-color: #093;
+}
+/* 轮播设置-end */
+
+/* 验证码-start */
+.validateCode {
+	background-image: url(code.jpg);
+	font-family: Arial;
+	font-style: italic;
+	color: Red;
+	border: 0;
+	padding: 2px 3px;
+	letter-spacing: 3px;
+	font-weight: bolder;
+}
+
+.validateUnchanged {
+	border: 0;
+}
+/* 验证码-end */
+
+/* 全屏遮罩-start */
+
+.bgdialog {
+	display: none;
+	position: absolute;
+	top: 0%;
+	left: 0%;
+	width: 100%;
+	height: 100%;
+	background-color: black;
+	z-index: 1001;
+	background: rgb(255, 255, 255);
+	background: rgba(255, 255, 255, 0.6);
+	/*background: transparent  #99ffffff;
+
+	zoom: 1;
+	filter:progid:DXImageTransform.Microsoft.gradient(startColorstr=#99ffffff,endColorstr=#99ffffff);
+	-ms-filter:
+		progid:DXImageTransform.Microsoft.gradient(startColorstr=#99ffffff, endColorstr=#99ffffff);*/
+}
+
+.adbox {
+	display: none;
+	position: absolute;
+	top: 0;
+	width: 100%;
+	height: 650px;
+	padding: 8px;
+	border: 2px solid #999999;
+	background-color: white;
+	z-index: 1002;
+	overflow: auto;
+}
+
+.timetipdialog {
+	font-size: 12px;
+	color: #F00;
+	height: 16px;
+	margin-bottom: 2px;
+}
+/* 全屏遮罩-end */
+
+/* 全屏广告-start */
+a, img {
+	border: 0;
+}
+
+.iframe_sty {
+	width: 0px;
+	height: 0px;
+	border: 0px;
+	overflow: hidden;
+}
+
+ul, ol {
+	padding: 0;
+}
+
+.bannerAll {
+	position: relative;
+	overflow: auto;
+	text-align: center;
+}
+
+.bannerAll li {
+	list-style: none;
+}
+
+.bannerAll ul li {
+	float: left;
+}
+
+#b04 {
+	width: 640px;
+}
+
+#b04 .dots {
+	position: absolute;
+	left: 0;
+	right: 0;
+	bottom: 20px;
+}
+
+#b04 .dots li {
+	display: inline-block;
+	width: 10px;
+	height: 10px;
+	margin: 0 4px;
+	text-indent: -999em;
+	border: 2px solid #fff;
+	border-radius: 6px;
+	cursor: pointer;
+	opacity: .4;
+	-webkit-transition: background .5s, opacity .5s;
+	-moz-transition: background .5s, opacity .5s;
+	transition: background .5s, opacity .5s;
+}
+
+#b04 .dots li.active {
+	background: #fff;
+	opacity: 1;
+}
+
+#b04 .arrow {
+	position: absolute;
+	top: 200px;
+}
+
+#b04 #al {
+	left: 15px;
+}
+
+#b04 #ar {
+	right: 15px;
+}
+/* 全屏广告-end */
+
+
+/* 问卷 start */
+.questtitle{
+	    display: block;
+    font-size: 1.17em;
+    -webkit-margin-before: 1em;
+    -webkit-margin-after: 1em;
+    -webkit-margin-start: 0px;
+    -webkit-margin-end: 0px;
+    font-weight: bold;
+	    text-align: center !important;
+    color: #00A1FF;
+}
+.quests{
+	color: black;
+    font-size: medium;
+	}
+	.questShow{
+
+	}
+
+	#questBtn {
+    padding: 0.5em 1em;
+    line-height: 1em;
+    cursor: pointer;
+    border-radius: 4px;
+    color: #000;
+    font-weight: bold;
+    font-size: inherit;
+    border: solid 1px #ccc;
+    box-shadow: 0 1px 5px rgba(0,0,0,0.2);
+    background-position: center bottom;
+}
+.questfoot{
+	 text-align: center;
+}
+/* 问卷 end */

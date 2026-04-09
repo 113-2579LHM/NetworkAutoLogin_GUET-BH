@@ -11,6 +11,8 @@
 // @updateURL https://update.greasyfork.org/scripts/434170/%E6%A1%82%E6%9E%97%E7%94%B5%E5%AD%90%E7%A7%91%E6%8A%80%E5%A4%A7%E5%AD%A6%E6%A0%A1%E5%9B%AD%E7%BD%91%E8%87%AA%E5%8A%A8%E7%99%BB%E5%BD%95%EF%BC%88%E5%8C%97%E6%B5%B7%EF%BC%89.meta.js
 // ==/UserScript==
 
+// 以上为脚本原作者NPC老李的信息，暂时保留，不做更改
+
 (function() {
 
 //先填写个人学号密码
@@ -23,6 +25,7 @@
     setTimeout(() => {
 
         //2025
+        //登录页面的classname变了，导致原来的方法失效，改用id捕获器
         if (document.getElementById('userId'))
         {
             document.getElementById('userId').value = username;
@@ -53,12 +56,17 @@
         //}
 
         //2024
+        // 登录控件的classname变化导致原方法失效
         if (document.getElementsByClassName('layui-btn layui-btn-normal layui-btn-big')[0].click() && document.getElementsByClassName('submit btn-yellow is-active')[0].id !== 'online')
         {
             document.getElementsByClassName('layui-btn layui-btn-normal layui-btn-big')[0].click()
         }
 
         //2025
+
+        //判断是否在线的逻辑有待修改
+        //可以添加一个自动刷新
+
         //if (document.getElementById('submitForm')[0].click() && document.getElementsByClassName('submit btn-yellow is-active')[0].id !== 'online')
         //{
         //    document.getElementById('submitForm')[0].click()
